@@ -1,5 +1,32 @@
 [
   {
+    "id": "historyexam",
+    "name": "한능검 기출",
+    "tagline": {
+      "ko": "한국사능력검정시험 기출, 한 문제씩 풀고 바로 채점",
+      "en": "Korean History Exam past questions, one at a time"
+    },
+    "description": {
+      "ko": "제57회~제81회 기본·심화 기출을 회차별로 한 문제씩 풉니다. 누르면 바로 채점하고, 틀린 문제는 모아서 다시 풀 수 있습니다.",
+      "en": "Work through Korean History Proficiency Test past papers (57th–81st, basic and advanced) one question at a time with instant grading and a wrong-answer review."
+    },
+    "tags": {
+      "ko": [
+        "웹",
+        "한국사",
+        "시험"
+      ],
+      "en": [
+        "Web",
+        "Korean history",
+        "Exam"
+      ]
+    },
+    "url": "/historyexam/",
+    "platform": "Web",
+    "status": "beta"
+  },
+  {
     "id": "travel-english",
     "name": "Travel English",
     "tagline": {
@@ -11,8 +38,16 @@
       "en": "Practice airport, hotel, restaurant, getting around, shopping, and emergency phrases across Survival → Conversation → Trouble. Includes a level check, browser TTS, and local progress."
     },
     "tags": {
-      "ko": ["웹", "영어", "여행"],
-      "en": ["Web", "English", "Travel"]
+      "ko": [
+        "웹",
+        "영어",
+        "여행"
+      ],
+      "en": [
+        "Web",
+        "English",
+        "Travel"
+      ]
     },
     "url": "/travel-english/",
     "github": "https://github.com/Mansejin/travel-english",
@@ -31,8 +66,16 @@
       "en": "Capture with Win+Shift+S, then press Ctrl+Shift+V in an Explorer folder to save a JPG. Ctrl+Shift+V only activates in Explorer when the clipboard holds an image — browsers and other apps keep their normal shortcuts. Ctrl+V is never intercepted."
     },
     "tags": {
-      "ko": ["Windows", "클립보드", "유틸"],
-      "en": ["Windows", "Clipboard", "Utility"]
+      "ko": [
+        "Windows",
+        "클립보드",
+        "유틸"
+      ],
+      "en": [
+        "Windows",
+        "Clipboard",
+        "Utility"
+      ]
     },
     "download": "https://github.com/Mansejin/clipboard-paste-jpg/releases/latest/download/clipboard-paste-jpg-win64.zip",
     "github": "https://github.com/Mansejin/clipboard-paste-jpg",
