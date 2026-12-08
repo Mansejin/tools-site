@@ -49,7 +49,7 @@
       b.className = picked.has(e.id) ? "on" : "";
       b.innerHTML = `<span class="n">${solved ? `${solved}/${e.items.length}` : "—"}</span>${e.no}회`;
       b.onclick = () => {
-        picked.has(e.id) ? picked.delete(e.id) : picked.add(e.id);
+        picked = new Set([e.id]);
         renderSetup();
       };
       box.append(b);
