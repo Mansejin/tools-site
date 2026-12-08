@@ -57,7 +57,7 @@ body {
   word-break: keep-all;
   overflow-wrap: break-word;
 }
-h1, h2, .lede { text-wrap: balance; }
+h1, h2 { text-wrap: balance; }
 p, li, .feedback { text-wrap: pretty; }
 button { font: inherit; cursor: pointer; color: inherit; }
 a { color: inherit; }
@@ -88,7 +88,7 @@ a { color: inherit; }
 .rule { width: 20px; height: 1px; background: currentColor; }
 h1 { margin: 16px 0 0; font-size: clamp(2.2rem, 7vw, 3.8rem); font-weight: 800; line-height: 1.08; letter-spacing: -.045em; }
 h1 em { font-style: normal; color: var(--accent); }
-.lede { margin: 18px 0 0; max-width: 30rem; font-size: 1.0625rem; line-height: 1.6; color: var(--text-2); }
+.lede { margin: 18px 0 0; font-size: 1.0625rem; line-height: 1.6; color: var(--text-2); }
 
 .block { margin-bottom: 28px; }
 .block-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; border-bottom: 1.5px solid var(--text); padding-bottom: 10px; margin-bottom: 14px; }
