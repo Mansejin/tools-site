@@ -27,8 +27,8 @@
   <link rel="alternate" hreflang="x-default" href="https://mansejin.com/en/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <script>
     (function () {
@@ -45,7 +45,7 @@
   <div class="page">
     <header class="site-header">
       <div class="header-top">
-        <a class="toys-link" href="toys/">장난감</a>
+        <a class="wordmark" href="./" aria-label="만세진 도구함 홈"><span class="wordmark-dot" aria-hidden="true"></span>만세진</a>
         <div class="header-actions">
           <label class="theme-switch">
             <input type="checkbox" class="theme-switch-input" role="switch">
@@ -59,9 +59,9 @@
       </div>
       <section class="identity" aria-labelledby="brand">
         <p id="brand" class="brand">만세진 도구함</p>
-        <h1 class="hero-lead">내가 불편해서 만든 것들</h1>
-        <p class="purpose">바이브 코딩으로 만든 실무·실생활 유틸을 모아 두는 런치패드. 필요한 도구를 골라 바로 쓰세요.</p>
-        <div class="identity-rule" aria-hidden="true"></div>
+        <h1 class="hero-lead">내가 <em>불편해서</em><br>만든 것들</h1>
+        <p class="purpose">일하다 막히고 살다 귀찮았던 순간마다 하나씩 만든 유틸. 골라서 바로 쓰세요.</p>
+        <p class="hero-stats" id="heroStats" hidden></p>
       </section>
     </header>
 
@@ -78,7 +78,6 @@
 
     <footer class="site-footer">
       <p>
-        <a href="toys/">장난감</a> ·
         <a href="en/">English</a> ·
         <button type="button" class="footer-link-btn" data-bug-report>버그 신고</button>
       </p>

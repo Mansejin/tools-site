@@ -4,7 +4,7 @@
 
 - 라이브: https://mansejin.com
 - Travel English: https://mansejin.com/travel-english/
-- 장난감(핑계 등): https://mansejin.com/toys/
+- 장난감(`/toys/`): 2026-12-08 폐쇄, 홈으로 이동 (하위 앱 파일은 남아 있음)
 - 포트폴리오: https://mansejin.com/portfolio/
 - 생성형 AI 비디오 노트: https://mansejin.com/portfolio/ai/
 - 구 주소 `tools.mansejin.com` → `mansejin.com` 으로 자동 이동

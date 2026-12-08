@@ -27,8 +27,8 @@
   <link rel="alternate" hreflang="x-default" href="https://mansejin.com/en/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body
@@ -38,7 +38,7 @@
   <div class="page">
     <header class="site-header">
       <div class="header-top">
-        <a class="toys-link" href="../toys/">Toys</a>
+        <a class="wordmark" href="./" aria-label="Mansejin Toolbox home"><span class="wordmark-dot" aria-hidden="true"></span>Mansejin</a>
         <div class="header-actions">
           <label class="theme-switch">
             <input type="checkbox" class="theme-switch-input" role="switch">
@@ -52,9 +52,9 @@
       </div>
       <section class="identity" aria-labelledby="brand">
         <p id="brand" class="brand">Mansejin Toolbox</p>
-        <h1 class="hero-lead">Built because stuff annoyed me</h1>
+        <h1 class="hero-lead">Built because stuff <em>annoyed</em> me</h1>
         <p class="purpose">A launchpad for vibe-coded utilities from real friction at work and in daily life. Pick a tool and use it.</p>
-        <div class="identity-rule" aria-hidden="true"></div>
+        <p class="hero-stats" id="heroStats" hidden></p>
       </section>
     </header>
 
@@ -71,7 +71,6 @@
 
     <footer class="site-footer">
       <p>
-        <a href="../toys/">Toys</a> ·
         <a href="../">한국어</a> ·
         <button type="button" class="footer-link-btn" data-bug-report>Report a bug</button>
       </p>

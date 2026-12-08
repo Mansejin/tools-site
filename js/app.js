@@ -24,6 +24,9 @@ const UI = {
     previewOffline:
       "로컬 미리보기 — 더미 데이터입니다. json 변경을 보려면 preview.bat을 실행하세요.",
     previewFallback: "json 로드 실패 — 더미 데이터로 표시 중입니다.",
+    statTools: "도구",
+    statStable: "안정판",
+    statUpdated: "최근 추가",
   },
   en: {
     all: "All",
@@ -42,6 +45,9 @@ const UI = {
     previewOffline:
       "Local preview — using dummy data. Run preview.bat to load tools.json.",
     previewFallback: "Could not load json — showing dummy data.",
+    statTools: "tools",
+    statStable: "stable",
+    statUpdated: "latest",
   },
 };
 
@@ -134,7 +140,7 @@ function renderTools() {
     return;
   }
 
-  grid.innerHTML = items.map(renderCard).join("");
+  grid.innerHTML = items.map((tool) => renderCard(tool, tools.indexOf(tool))).join("");
 
   grid.querySelectorAll(".tool-details").forEach((details) => {
     if (expandedIds.has(details.dataset.toolId)) {
@@ -159,7 +165,7 @@ function renderTools() {
   });
 }
 
-function renderCard(tool) {
+function renderCard(tool, index) {
   const status = tool.status || "stable";
   const tags = pickTags(tool)
     .map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`)
@@ -200,9 +206,11 @@ function renderCard(tool) {
   return `<article class="tool-card" id="${escapeHtml(tool.id)}">
     <details class="tool-details" data-tool-id="${escapeHtml(tool.id)}">
       <summary class="tool-summary">
+        <span class="tool-index">${String(index + 1).padStart(2, "0")}</span>
         <div class="tool-summary-main">
           <h2>${escapeHtml(tool.name)}</h2>
           <p class="tagline">${escapeHtml(pickLocalized(tool.tagline))}</p>
+          ${tool.platform ? `<span class="tool-platform">${escapeHtml(tool.platform)}</span>` : ""}
         </div>
         <div class="tool-summary-aside">
           <span class="status status-${escapeHtml(status)}">${escapeHtml(status)}</span>
@@ -212,7 +220,6 @@ function renderCard(tool) {
       <div class="tool-details-body">
         <p class="description">${escapeHtml(pickLocalized(tool.description))}</p>
         <div class="meta">
-          ${tool.platform ? `<span>${escapeHtml(t.platform)}: <strong>${escapeHtml(tool.platform)}</strong></span>` : ""}
           ${tool.shortcut ? `<span>${escapeHtml(t.shortcut)}: <strong>${escapeHtml(tool.shortcut)}</strong></span>` : ""}
         </div>
         <div class="tags">${tags}</div>
@@ -259,6 +266,19 @@ async function loadTools() {
   }
 }
 
+function renderStats() {
+  const el = document.getElementById("heroStats");
+  if (!el) return;
+  const stable = tools.filter((tool) => (tool.status || "stable") === "stable").length;
+  const latest = tools[0] ? tools[0].name : "";
+  el.innerHTML = [
+    `<span><b>${tools.length}</b> ${escapeHtml(t.statTools)}</span>`,
+    `<span><b>${stable}</b> ${escapeHtml(t.statStable)}</span>`,
+    latest ? `<span>${escapeHtml(t.statUpdated)} <b>${escapeHtml(latest)}</b></span>` : "",
+  ].join("");
+  el.hidden = false;
+}
+
 async function init() {
   grid.innerHTML = `<p class="loading">${escapeHtml(t.loading)}</p>`;
 
@@ -268,6 +288,7 @@ async function init() {
     return;
   }
 
+  renderStats();
   renderFilters(collectTags(tools));
   renderTools();
 }
