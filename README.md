@@ -5,6 +5,7 @@
 - 라이브: https://mansejin.com
 - Travel English: https://mansejin.com/travel-english/
 - 장난감(`/toys/`): 2026-12-08 폐쇄. 하위 앱(핑계·탈모·포커·홀덤·쿠폰·체스·로또·stagecue)과 chess-app·holdem-app 소스 삭제, 필요하면 git 기록에서 복구
+- StageCue(`/musical-blocking/`)·Mindtree(`/mindtree/`, `mindtree-app/`)·제품 찾기(`/product-search/`): 2026-12-11 삭제 (제품 찾기 Worker·D1도 삭제)
 - 포트폴리오: https://mansejin.com/portfolio/
 - 생성형 AI 비디오 노트: https://mansejin.com/portfolio/ai/
 - 구 주소 `tools.mansejin.com` → `mansejin.com` 으로 자동 이동
